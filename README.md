@@ -1,6 +1,6 @@
 # Contextual Stochastic Optimization in Healthcare — Hospital Patient Flow
 
-> **Course:** STQD6134 — Business Analytics
+> **Course:** STQD6134 - Business Analytics
 > **Assignment:** Video Submission II (20%)
 > **Institution:** Universiti Kebangsaan Malaysia (UKM)
 > **Supervisor:** Assoc. Prof. Dr. Zamira Hasanah Zamzuri
@@ -123,22 +123,6 @@ shiny::runApp("R/hospital_cso_analysis.R")
 # Or open in RStudio → click "Run App"
 ```
 
----
-
-## Fixes Applied to Original Script
-
-| # | Issue | Fix |
-|---|---|---|
-| 1 | **Syntax error in `Severity_Score` mutate** — `if_else()` was incorrectly placed as a second argument to `round()` instead of being added to the expression | Fixed: moved `if_else(Source == "Emergency", 1.2, 0)` inside the sum |
-| 2 | **Shiny `server` function defined inside `ui`** — server was indented as if it were part of the dashboardBody, making `shinyApp(ui, server)` fail with "server not found" | Fixed: server defined at top level, not nested |
-| 3 | **Missing HDU ward** — original had only 3 wards; gap between General Ward and Specialized ICU is clinically unrealistic | Added "HDU (High Dependency)" for Severity 6–7 |
-| 4 | **C-RO strategy had no effect on dashboard** — strategy selector existed but was not wired to any reactive logic | Added `is_cro` flag that adjusts robustness KPI colour, model resilience mean, and capacity stress cap |
-| 5 | **`install.packages()` called inline** | Replaced with safe `if (!requireNamespace(...))` pattern |
-| 6 | **`size` deprecated in `geom_vline()`** | Replaced with `linewidth` (ggplot2 ≥ 3.4) |
-| 7 | **Gauge plot missing HDU** | Added 4th bar for HDU alongside ICU, General, ER |
-| 8 | **No `CSO_Strategy` column in exported CSV** | Added `CSO_Strategy` column to exported data |
-
----
 
 ## Expert Interview Validation
 
@@ -150,20 +134,6 @@ A LinkedIn interview was conducted with **Norainy Preemamilla Binti Narayanan**,
 
 ---
 
-## Team Contributions
-
-| Member | Role |
-|---|---|
-| Suhaimi (P165962) | Lead, article selection, Part 2 animation & slide design |
-| Nizam (P160404) | Coordinator, references, Part 1 presentation |
-| Mohammed (P161592) | Part 1 lead, report writing, slide design |
-| Fakhrullah (P154625) | Video compilation, references, Part 2 presentation |
-| Dong Qianqi (P161798) | Part 1 writing & slides |
-| Shujah (P154643) | Part 1 discussion |
-| Zhang Ruixuan (P165398) | Dataset, R code & Shiny dashboard, Part 2 slides/presentation |
-| **Shhab (P166175)** | **Expert questionnaire design, expert interview (LinkedIn), Part 2 discussion** |
-
----
 
 ## New Skills Demonstrated
 
