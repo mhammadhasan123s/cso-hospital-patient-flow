@@ -1,4 +1,4 @@
-# Contextual Stochastic Optimization in Healthcare — Hospital Patient Flow
+# Contextual Stochastic Optimization in Healthcare - Hospital Patient Flow
 
 > **Course:** STQD6134 - Business Analytics
 > **Assignment:** Video Submission II (20%)
@@ -15,7 +15,7 @@
 
 ---
 
-## Creative Application — Cross-Industry Translation
+## Creative Application - Cross-Industry Translation
 
 **"From Warehouse to Ward: Adapting CSO for Hospital Patient Flow"**
 
